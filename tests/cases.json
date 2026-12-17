@@ -6621,5 +6621,45 @@
  "name": "AR E471 (من اصل نباتي أو حيواني) stays doubtful",
  "ingredients": "مستحلب: E471 (من اصل نباتي أو حيواني)",
  "expect": "doubtful"
-}
+},
+ {
+  "name": "CS real product 8593807131630: želatina",
+  "ingredients": "cukr, glukózový sirup, želatina, ovocné šťávy z hroznů",
+  "expect": "doubtful"
+ },
+ {
+  "name": "SK želatína",
+  "ingredients": "cukor, glukózový sirup, želatína, aróma",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CS real product 20106430: líh",
+  "ingredients": "14% pasterované vaječné žloutky, líh, aromata",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CS etylalkohol",
+  "ingredients": "cukr, etylalkohol, aroma",
+  "expect": "doubtful"
+ },
+ {
+  "name": "PL spirytus",
+  "ingredients": "cukier, spirytus, aromat",
+  "expect": "doubtful"
+ },
+ {
+  "name": "CS spirit vinegar stays clean",
+  "ingredients": "voda, kvasný ocet lihový, sůl",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PL spirit vinegar stays clean",
+  "ingredients": "woda, ocet spirytusowy, sól",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CS želé stays clean",
+  "ingredients": "ovocné želé, cukr",
+  "expect": "no_forbidden"
+ }
 ]
