@@ -6621,5 +6621,40 @@
  "name": "AR E471 (من اصل نباتي أو حيواني) stays doubtful",
  "ingredients": "مستحلب: E471 (من اصل نباتي أو حيواني)",
  "expect": "doubtful"
-}
+},
+ {
+  "name": "DE real product 4016993012698: mit mikrobiellem Lab",
+  "ingredients": "Milch, Salz, hergestellt mit mikrobiellem Lab",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE Lab (mikrobiell)",
+  "ingredients": "Milch, Salz, Lab (mikrobiell)",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE mikrobiellen Lab",
+  "ingredients": "Gouda, Milch, Salz, mikrobiellen Lab",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "CS real product 20108281: mikrobiální syřidlo",
+  "ingredients": "mléko, sůl, mikrobiální syřidlo",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "PL podpuszczka mikrobiologiczna",
+  "ingredients": "mleko, sól, podpuszczka mikrobiologiczna",
+  "expect": "no_forbidden"
+ },
+ {
+  "name": "DE plain Lab stays doubtful",
+  "ingredients": "Milch, Salz, Lab",
+  "expect": "doubtful"
+ },
+ {
+  "name": "DE tierisches Lab stays doubtful",
+  "ingredients": "Milch, Salz, tierisches Lab",
+  "expect": "doubtful"
+ }
 ]
